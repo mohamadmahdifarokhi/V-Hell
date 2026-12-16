@@ -7,6 +7,15 @@
     "frontend",
     "backend"
   ],
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "overrides": {
+    "picomatch": "4.0.7",
+    "ajv": "8.20.0",
+    "glob": "14.0.6",
+    "minimatch": "11.0.13"
+  },
   "scripts": {
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "dev:frontend": "cd frontend && npm run dev",
